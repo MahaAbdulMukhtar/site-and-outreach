@@ -29,4 +29,4 @@ While building my habit tracker, I ran into a problem with the streak. If it cou
 
 # The ask
 
-TODO
+Email me at mahaabdulmukhtar@gmail.com about a junior MERN or full stack role that starts in March.
