@@ -5,19 +5,19 @@ export default function Home() {
     <main>
       {/* YOUR TURN start home-hero */}
       <h1>
-        I am Maha, a final year student and MERN Stack developer who built
-        Explorra, a travel website.
+        I am Maha, a developer who builds responsive and functional web apps.
       </h1>
       <p>
         I am looking for a junior MERN stack developer role that starts in
         March.
       </p>
+      <a href="mailto:mahaabdulmukhtar@gmail.com">mahaabdulmukhtar@gmail.com</a>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
       <p>
-        I designed and worked on the frontend of a website where students find
-        hostels and contact owners on WhatsApp. I did this as part of a team
-        project at Amal Academy.
+        Designed and worked on the frontend of a website where students can
+        easily search and find hostels based on their preferences and contact
+        owners on WhatsApp, as part of a team project at Amal Academy.
       </p>
       <p>
         We built it because students were losing trips to hostels that looked
