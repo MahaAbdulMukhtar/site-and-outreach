@@ -1,5 +1,18 @@
 # Lab 1: the site
 
+## Three questions (home)
+
+### Hero 1 line for each question
+
+1. Yes, it carry the information the visitor needs to know Who I am, and What I do.
+2. It's for visitors, recruiters, Job Provides and Who needs my services.
+3. Yes, its from my own content.
+
+### First Card 1 line for each question
+1. Yes, it carry the information the visitor needs to know about my project, What, Why, Result and link to my Project.
+2. It's for those who needs to know What, Why and How I build and wants to see my work.
+3. Yes, its from my own content.
+
 ## Content checklist (chapter 2.4)
 
 1. The home section has exactly two sentences.

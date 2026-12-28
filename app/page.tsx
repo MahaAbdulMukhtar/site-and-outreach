@@ -14,18 +14,23 @@ export default function Home() {
       <a href="mailto:mahaabdulmukhtar@gmail.com">mahaabdulmukhtar@gmail.com</a>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
-      <p>
-        Designed and worked on the frontend of a website where students can
-        easily search and find hostels based on their preferences and contact
-        owners on WhatsApp, as part of a team project at Amal Academy.
-      </p>
-      <p>
-        We built it because students were losing trips to hostels that looked
-        different from their photos, and parents worried about whether those
-        hostels were safe.
-      </p>
-      <p>Our team onboarded 30 hostels and engaged 50 students.</p>
-      {null}
+      <h2>Projects</h2>
+      <ul>
+        {projects.map((p) => (
+          <li key={p.title}>
+            <h3>{p.title}</h3>
+            <p>{p.what}</p>
+            <p>{p.why}</p>
+            <p>{p.result}</p>
+            {p.link ? (
+              <a href={p.link}>Open {p.title}</a>
+            ) : (
+              <p>{p.noLinkReason}</p>
+            )}
+          </li>
+        ))}
+      </ul>
+
       {/* YOUR TURN end project-cards */}
     </main>
   );
