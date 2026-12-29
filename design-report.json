@@ -21,8 +21,8 @@
           ]
         },
         "measure_ch": {
-          "min": 29.6,
-          "max": 32.86
+          "min": 26.53,
+          "max": 29.79
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -44,13 +44,58 @@
           ]
         },
         "measure_ch": {
-          "min": 39.56,
-          "max": 87.85
+          "min": 27.01,
+          "max": 62.85
         },
         "spacing_share": 1,
         "contrast_failures": []
       },
       "accessibility": 91
+    },
+    "/about": {
+      "375": {
+        "sizes": [
+          16,
+          18,
+          24
+        ],
+        "ratio": {
+          "best": 1.225,
+          "largest_gap": 0.109,
+          "ratios": [
+            1.125,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 29.79,
+          "max": 29.79
+        },
+        "spacing_share": 1,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          16,
+          18,
+          32
+        ],
+        "ratio": {
+          "best": 1.414,
+          "largest_gap": 0.364,
+          "ratios": [
+            1.125,
+            1.778
+          ]
+        },
+        "measure_ch": {
+          "min": 62.85,
+          "max": 62.85
+        },
+        "spacing_share": 1,
+        "contrast_failures": []
+      },
+      "accessibility": 95
     },
     "/blog": {
       "375": {
@@ -158,10 +203,6 @@
     }
   },
   "skipped": [
-    {
-      "path": "/about",
-      "reason": "no body text"
-    },
     {
       "path": "newest article",
       "reason": "no article yet"

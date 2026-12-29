@@ -23,14 +23,17 @@ body {
     background: var(--bg);
 }
 
-.home-page {
+.home-page,
+.about-page {
+    box-sizing: border-box;
+    width: calc(100% - var(--space-3) - var(--space-3));
     max-width: var(--measure);
     margin: 0 auto;
     padding: var(--space-5) var(--space-3);
     color: var(--ink);
     background: var(--bg);
     font-family: var(--font-body);
-    font-size: var(--size-1);
+    font-size: var(--size-0);
     line-height: var(--leading);
 }
 
@@ -39,7 +42,8 @@ body {
     gap: var(--space-2);
 }
 
-.home-hero h1 {
+.home-hero h1,
+.about-page h1 {
     color: var(--accent);
     font-size: var(--size-2);
 }
@@ -107,7 +111,29 @@ body {
     max-width: var(--measure);
 }
 
+.about-text p {
+    color: var(--muted);
+    font-size: var(--size-0);
+    line-height: var(--leading);
+}
+
 .about-text p + p {
     margin-top: var(--space-3);
+}
+
+.about-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-7);
+    margin-top: var(--space-3);
+}
+
+.about-text a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: var(--border-width);
+    text-underline-offset: var(--space-1);
 }
 /* YOUR TURN end about-styles */
