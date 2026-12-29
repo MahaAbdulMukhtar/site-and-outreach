@@ -9,42 +9,48 @@
       "375": {
         "sizes": [
           16,
-          32
+          18,
+          24
         ],
         "ratio": {
-          "best": 2,
-          "largest_gap": 0,
+          "best": 1.225,
+          "largest_gap": 0.109,
           "ratios": [
-            2
+            1.125,
+            1.333
           ]
         },
         "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
+          "min": 29.6,
+          "max": 32.86
         },
-        "spacing_share": 0.833,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
         "sizes": [
           16,
+          18,
+          24,
           32
         ],
         "ratio": {
-          "best": 2,
-          "largest_gap": 0,
+          "best": 1.26,
+          "largest_gap": 0.135,
           "ratios": [
-            2
+            1.125,
+            1.333,
+            1.333
           ]
         },
         "measure_ch": {
-          "min": 158,
-          "max": 158
+          "min": 39.56,
+          "max": 87.85
         },
-        "spacing_share": 0.833,
+        "spacing_share": 1,
         "contrast_failures": []
       },
-      "accessibility": 90
+      "accessibility": 91
     },
     "/blog": {
       "375": {
@@ -60,10 +66,10 @@
           ]
         },
         "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
+          "min": 46.87,
+          "max": 46.87
         },
-        "spacing_share": 0.667,
+        "spacing_share": null,
         "contrast_failures": []
       },
       "1280": {
@@ -79,10 +85,10 @@
           ]
         },
         "measure_ch": {
-          "min": 158,
-          "max": 158
+          "min": 160,
+          "max": 160
         },
-        "spacing_share": 0.667,
+        "spacing_share": null,
         "contrast_failures": []
       },
       "accessibility": 95
@@ -111,10 +117,10 @@
           ]
         },
         "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
+          "min": 46.87,
+          "max": 46.87
         },
-        "spacing_share": 0.655,
+        "spacing_share": null,
         "contrast_failures": []
       },
       "1280": {
@@ -142,10 +148,10 @@
           ]
         },
         "measure_ch": {
-          "min": 158,
-          "max": 158
+          "min": 160,
+          "max": 160
         },
-        "spacing_share": 0.655,
+        "spacing_share": null,
         "contrast_failures": []
       },
       "accessibility": 95
@@ -161,5 +167,5 @@
       "reason": "no article yet"
     }
   ],
-  "accessibility": 90
+  "accessibility": 91
 }
