@@ -103,4 +103,11 @@ body {
 
 /* YOUR TURN start about-styles */
 /* Chapter 3.5. Any new rules for the about page go here. */
+.about-text {
+    max-width: var(--measure);
+}
+
+.about-text p + p {
+    margin-top: var(--space-3);
+}
 /* YOUR TURN end about-styles */
