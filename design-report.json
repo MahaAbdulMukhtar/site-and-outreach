@@ -100,94 +100,47 @@
     "/blog": {
       "375": {
         "sizes": [
-          13.5,
           16,
           18,
           24
         ],
         "ratio": {
-          "best": 1.211,
-          "largest_gap": 0.122,
+          "best": 1.225,
+          "largest_gap": 0.109,
           "ratios": [
-            1.185,
             1.125,
             1.333
           ]
         },
         "measure_ch": {
           "min": 29.79,
-          "max": 39.72
+          "max": 29.79
         },
         "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
         "sizes": [
-          13.5,
           16,
           18,
-          24,
           32
         ],
         "ratio": {
-          "best": 1.241,
-          "largest_gap": 0.116,
+          "best": 1.414,
+          "largest_gap": 0.364,
           "ratios": [
-            1.185,
             1.125,
-            1.333,
-            1.333
+            1.778
           ]
         },
         "measure_ch": {
           "min": 62.85,
-          "max": 83.8
+          "max": 62.85
         },
         "spacing_share": 1,
         "contrast_failures": []
       },
       "accessibility": 95
-    },
-    "/blog/hello-sample": {
-      "375": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
-          "largest_gap": 0,
-          "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 46.87,
-          "max": 46.87
-        },
-        "spacing_share": null,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
-          "largest_gap": 0,
-          "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 66,
-          "max": 66
-        },
-        "spacing_share": null,
-        "contrast_failures": []
-      },
-      "accessibility": 90
     },
     "/style": {
       "375": {
@@ -253,6 +206,11 @@
       "accessibility": 95
     }
   },
-  "skipped": [],
-  "accessibility": 90
+  "skipped": [
+    {
+      "path": "newest article",
+      "reason": "no article yet"
+    }
+  ],
+  "accessibility": 91
 }
