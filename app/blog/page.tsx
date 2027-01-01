@@ -6,10 +6,24 @@ export const metadata = { title: "Writing" };
 export default function BlogIndex() {
   const posts = listPosts();
   return (
-    <main>
+    <main className="blog-page">
       <h1>Writing</h1>
       {/* YOUR TURN start post-list */}
-      <p>No articles yet</p>
+      {posts.length === 0 ? (
+        <p className="blog-empty">No articles yet</p>
+      ) : (
+        <ul className="blog-post-list">
+          {posts.map((post) => (
+            <li className="blog-post" key={post.slug}>
+              <a className="blog-post-title" href={`/blog/${post.slug}`}>
+                {post.title}
+              </a>
+              <p className="blog-post-date">{formatDate(post.date)}</p>
+              <p>{post.body.split(".")[0] + "."}</p>
+            </li>
+          ))}
+        </ul>
+      )}
       {/* YOUR TURN end post-list */}
     </main>
   );
