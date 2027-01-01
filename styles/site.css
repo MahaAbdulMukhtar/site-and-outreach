@@ -172,4 +172,8 @@ body {
     color: var(--muted);
     font-size: var(--size--1);
 }
+
+.article-body {
+    max-width: var(--measure);
+}
 /* YOUR TURN end about-styles */
