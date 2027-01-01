@@ -19,7 +19,20 @@ const font = Literata({
 
 // YOUR TURN start site-metadata
 // Chapter 3.8. Export metadata with metadataBase, a title template, a description and openGraph.
-export const metadata: Metadata = {};
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
+  title: {
+    default: "Maha Abdul Mukhtar, full-stack developer",
+    template: "%s | Maha Abdul Mukhtar",
+  },
+  description: "Maha builds builds responsive and functional web apps with React, Next.js, and Node.js. Read her projects and articles ",
+  openGraph: {
+    url: siteUrl(),
+    title: "Maha Abdul Mukhtar, full-stack developer",
+    description: "Maha builds builds responsive and functional web apps with React, Next.js, and Node.js. Read her projects and articles ",
+    type: "website",
+  },
+};
 // YOUR TURN end site-metadata
 
 export default function RootLayout({ children }: { children: ReactNode }) {
