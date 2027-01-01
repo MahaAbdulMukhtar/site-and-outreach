@@ -1,7 +1,7 @@
 ---
 title: "My Avatar was saved but my user wasn't"
 date: "2027-01-01"
-draft: true
+draft: false
 ---
  
 ## The problem
@@ -25,10 +25,13 @@ So the expected signup flow was to send the form data, save the avatar, create t
 
 ## What I tried
 I checked the browser response. The server returned `400 Bad Request`. Later it returned `500 Internal Server Error`.
-The 400 message meant that the server understood the request but rejected it. The 500 meant that the server had stopped because of an unexpected problem. These responses told me that the request was reaching the backend. They did not tell me why the database stayed empty.
+   - The 400 message meant that the server understood the request but rejected it. 
+   - The 500 meant that the server had stopped because of an unexpected problem. 
+
+These responses told me that the request was reaching the backend. They did not tell me why the database stayed empty.
 Next, I checked the `uploads` folder to find the selected avatar. It was there. I also checked the MongoDB collections and expected to find a user document.
 The avatar file existed and in correct location, but the user did not. This was my first clue. Multer had saved the file, but a successful file upload did not prove that signup reached the database.
-I restarted the backend and tried signup again with an unused email. I expected that this would remove the duplicate-email problem. The request still ended with 500.
+
 Then I checked the backend terminal. I expected to see the exact name or property that caused the error. The signup controller called `sendMail`, but it did not import that function.
 
 This is a real example of the mismatch I found:
@@ -64,15 +67,10 @@ But this object was only stored in server memory. The signup handler did not cal
 
 I also compared the avatar value with the Mongoose schema. I expected the avatar to be an object. The schema needed `public_id` and `url`. The controller had passed a string instead.
 This mismatch could prevent `User.create()` from passing Mongoose validation. I could not yet blame the database because no insert was happening in this handler.
-I found that the activation flow had a separate job. The signup request sent activation information, but the actual database write happened only when the activation endpoint ran.
-I corrected the variable names and the mailer recipient field. I also checked that the Multer destination matched the folder. I did not move on until I could send an activation email.
+I found that the activation flow had a separate job. The signup request sent activation information, but the actual database write happened only when the activation endpoint ran. I did not move on until I could send an activation email.
 Then I opened the activation link. I expected the route to validate the token and create the user. I watched the backend response and checked the MongoDB database name and `users` collection.
-Finally, I saw the user record. The output of this verification was simple:
-```text
-Avatar file: saved in uploads/
-Activation response: success
-MongoDB collection: user record found
-```
+Finally, I saw the user record. 
+
 ## What worked and why
 The fix worked because it repaired the full chain instead of changing only the browser message.
 Multer saved the avatar to the correct folder. The mail helper used the correct recipient property. The activation route received the link and ran the database write. The Mongoose document also matched the schema shape.
@@ -81,6 +79,12 @@ The 500 response also made more sense after this. The problem was not one single
 
 ## What I would do differently
 I would trace the request before writing another fix. I would record the browser response, the backend terminal output, the upload result, and the activation result in one list.
-I would also verify each stage with a clear question. Did Multer receive the file? Did the mail helper receive the recipient? Did the activation route run `User.create()`? Did Mongoose find the expected database and collection?
+
+I would also verify each stage with a clear question. 
+   - Did Multer receive the file? 
+   - Did the mail helper receive the recipient? 
+   - Did the activation route run `User.create()`? 
+   - Did Mongoose find the expected database and collection?
+
 I would not treat an uploaded avatar as success. I would not treat an email arrival as success. I would define success as a validated MongoDB record created by the expected route.
 

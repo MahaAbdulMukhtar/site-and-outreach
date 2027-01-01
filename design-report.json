@@ -50,7 +50,7 @@
         "spacing_share": 1,
         "contrast_failures": []
       },
-      "accessibility": 91
+      "accessibility": 95
     },
     "/about": {
       "375": {
@@ -100,44 +100,99 @@
     "/blog": {
       "375": {
         "sizes": [
+          13.5,
           16,
           18,
           24
         ],
         "ratio": {
-          "best": 1.225,
-          "largest_gap": 0.109,
+          "best": 1.211,
+          "largest_gap": 0.122,
           "ratios": [
+            1.185,
             1.125,
             1.333
           ]
         },
         "measure_ch": {
           "min": 29.79,
-          "max": 29.79
+          "max": 39.72
         },
         "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
         "sizes": [
+          13.5,
           16,
           18,
+          24,
           32
         ],
         "ratio": {
-          "best": 1.414,
-          "largest_gap": 0.364,
+          "best": 1.241,
+          "largest_gap": 0.116,
           "ratios": [
+            1.185,
             1.125,
-            1.778
+            1.333,
+            1.333
           ]
         },
         "measure_ch": {
           "min": 62.85,
-          "max": 62.85
+          "max": 83.8
         },
         "spacing_share": 1,
+        "contrast_failures": []
+      },
+      "accessibility": 95
+    },
+    "/blog/avatar-was-saved-but-user-wasnt": {
+      "375": {
+        "sizes": [
+          13,
+          16,
+          24,
+          32
+        ],
+        "ratio": {
+          "best": 1.35,
+          "largest_gap": 0.15,
+          "ratios": [
+            1.231,
+            1.5,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 46.87,
+          "max": 46.87
+        },
+        "spacing_share": null,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          13,
+          16,
+          24,
+          32
+        ],
+        "ratio": {
+          "best": 1.35,
+          "largest_gap": 0.15,
+          "ratios": [
+            1.231,
+            1.5,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 66,
+          "max": 66
+        },
+        "spacing_share": null,
         "contrast_failures": []
       },
       "accessibility": 95
@@ -206,11 +261,6 @@
       "accessibility": 95
     }
   },
-  "skipped": [
-    {
-      "path": "newest article",
-      "reason": "no article yet"
-    }
-  ],
-  "accessibility": 91
+  "skipped": [],
+  "accessibility": 95
 }
