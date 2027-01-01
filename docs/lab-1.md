@@ -1,9 +1,8 @@
 # Lab 1: the site
 
-## Three questions (home)
+## Chapter 3.4
 
 ### Hero 1 line for each question
-
 1. Yes, it carry the information the visitor needs to know Who I am, and What I do.
 2. It's for visitors, recruiters, Job Provides and Who needs my services.
 3. Yes, its from my own content.
@@ -12,6 +11,20 @@
 1. Yes, it carry the information the visitor needs to know about my project, What, Why, Result and link to my Project.
 2. It's for those who needs to know What, Why and How I build and wants to see my work.
 3. Yes, its from my own content.
+
+## Chapter 3.5
+Some sentences in my story were longer than 20 words and had unnecessary words. I rewrote them to make the story shorter and clearer.
+
+## Chapter 3.6
+1. lists newest first:
+It expected unquoted/quoted-date, and page name (slug), but it got wrong order and also draft-post.
+
+## Chapter 3.7
+Sharing one filter by index and 
+`generateStaticParams` keeps the index and article pages in sync, it prevents broken links and drafts reachable by URL.
+
+## Chapter 3.8
+If image fails to load, a stranger may still see the page title and its text description next to the link. The `og:description` tag carries the message, while `og:title` identifies the page.
 
 ## Content checklist (chapter 2.4)
 

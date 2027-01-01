@@ -12,7 +12,7 @@ export default function Home() {
           I am looking for a junior MERN stack developer role that starts in
           March.
         </p>
-        <a href="mailto:mahaabdulmukhtar@gmail.com">
+        <a href="mailto:mahaabdulmukhtar@gmail.com" target="_blank">
           mahaabdulmukhtar@gmail.com
         </a>
       </section>
@@ -28,7 +28,9 @@ export default function Home() {
               <p>{p.why}</p>
               <p>{p.result}</p>
               {p.link ? (
-                <a href={p.link}>Open {p.title}</a>
+                <a href={p.link} target="_blank">
+                  Open {p.title}
+                </a>
               ) : (
                 <p>{p.noLinkReason}</p>
               )}

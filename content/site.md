@@ -5,7 +5,7 @@ I am looking for a junior MERN stack developer role that starts in March.
 
 # About
 
-While building my habit tracker, I ran into a problem with the streak. If it counted today, it would drop to zero every morning before I'd ticked anything. I thought about it and realised an unticked day isn't a missed day until it's over. So I made the streak count from yesterday, and add today once it's ticked.
+While building my habit tracker, I ran into a problem with the streak. If it counted today, it showed zero every morning before I ticked anything. An unticked day isn’t a missed day until it’s over. So I count from yesterday, and add today once it’s ticked.
 
 # Hamari Manzil
 
