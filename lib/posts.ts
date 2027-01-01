@@ -23,10 +23,18 @@ export function readAllPosts(): Post[] {
     .readdirSync(/* turbopackIgnore: true */ dir)
     .filter((file) => file.endsWith(".md"))
     .map((file) => {
-      const { data, content } = matter(fs.readFileSync(path.join(/* turbopackIgnore: true */ dir, file), "utf8"));
+      const { data, content } = matter(
+        fs.readFileSync(
+          path.join(/* turbopackIgnore: true */ dir, file),
+          "utf8",
+        ),
+      );
       return {
         slug: file.replace(/\.md$/, ""),
-        title: typeof data.title === "string" ? data.title : file.replace(/\.md$/, ""),
+        title:
+          typeof data.title === "string"
+            ? data.title
+            : file.replace(/\.md$/, ""),
         date: (data.date as string | Date | undefined) ?? "",
         draft: data.draft === true,
         body: content,
@@ -44,13 +52,19 @@ export function listPosts(): Post[] {
 
   // YOUR TURN start hide-drafts
   // Chapter 3.7. Drafts are not hidden yet.
+  const visible = posts.filter(
+    (post) => !(process.env.NODE_ENV === "production" && post.draft),
+  );
   // YOUR TURN end hide-drafts
 
   // YOUR TURN start sort-posts
   // Chapter 3.7. The posts are not sorted yet.
+  visible.sort(
+    (a,b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+  );
   // YOUR TURN end sort-posts
 
-  return posts;
+  return visible;
 }
 
 export function getPost(slug: string): Post | undefined {
@@ -60,7 +74,12 @@ export function getPost(slug: string): Post | undefined {
 export function formatDate(date: string | Date): string {
   const d = new Date(date);
   if (Number.isNaN(d.getTime())) return "";
-  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  return d.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 }
 
 // The first sentence of a post body, for the index and for the social card description.
