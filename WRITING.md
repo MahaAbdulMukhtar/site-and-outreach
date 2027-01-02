@@ -2,6 +2,12 @@
 
 For each article, three lines: what it is about, what you cut, what was hard.
 
+## Article 1: My Avatar was saved but my user wasn't
+
+- About: A signup flow that saved the avatar but not the user’s data.
+- Cut: I removed the parts about things I tried that weren’t related to the problem.
+- Hard: Remembering and writing down the entire problem-solving process.
+
 ## Article 1: The night a retry loop ate my queue
 
 - About: a payment queue that stopped moving because a retry loop had no wait and no limit.
