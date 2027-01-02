@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { renderMarkdown } from "../../../lib/markdown";
-import { formatDate, getPost, listPosts } from "../../../lib/posts";
+import { firstSentence, formatDate, getPost, listPosts } from "../../../lib/posts";
 
 export const dynamicParams = false;
 
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) notFound();
-  const description = post.body.split(".")[0] + "."; // first sentence
+  const description = firstSentence(post.body);
   return {
     title: post.title,
     description,
@@ -39,10 +39,10 @@ export default async function Article({ params }: Props) {
   const html = renderMarkdown(post.body);
 
   return (
-    <main>
-      <article>
+    <main className="blog-page">
+      <article className="blog-article">
         <h1>{post.title}</h1>
-        <time>{formatDate(post.date)}</time>
+        <time className="blog-post-date">{formatDate(post.date)}</time>
         <div
           className="article-body"
           dangerouslySetInnerHTML={{ __html: html }}

@@ -15,11 +15,11 @@ export default function BlogIndex() {
         <ul className="blog-post-list">
           {posts.map((post) => (
             <li className="blog-post" key={post.slug}>
-              <a className="blog-post-title" href={`/blog/${post.slug}`}>
+              <Link className="blog-post-title" href={`/blog/${post.slug}`}>
                 {post.title}
-              </a>
+              </Link>
               <p className="blog-post-date">{formatDate(post.date)}</p>
-              <p>{post.body.split(".")[0] + "."}</p>
+              <p>{firstSentence(post.body)}</p>
             </li>
           ))}
         </ul>
